@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #faf8f8; /* Background sangat soft pink-putih */
+    display: flex;
+    min-height: 100vh;
+    color: #2d2728;
+}
+
+
+.sidebar {
+    width: 280px;
+    background-color: #8a4f59; /* Warna Utama Dusty Rose */
+    height: 100vh;
+    padding: 40px 25px;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 4px 0 20px rgba(138, 79, 89, 0.1);
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+}
+
+.sidebar h2 {
+    color: white;
+    font-family: 'Playfair Display', serif;
+    margin-top: 0;
+    font-size: 26px;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px 18px;
+    color: #f0eae4;
+    text-decoration: none;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    font-size: 15px;
+}
+
+.sidebar a:hover, .sidebar a.active {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+    transform: translateX(8px);
+}
+
+
+.main-content {
+    margin-left: 280px;
+    flex: 1;
+    padding: 50px 5%;
+    box-sizing: border-box;
+}
+
+
+.card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #f0eae4;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+    margin-bottom: 30px;
+}
+
+.card h1 {
+    font-family: 'Playfair Display', serif;
+    color: #8a4f59;
+    margin-top: 0;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.stat-item {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid #f0eae4;
+    transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(138, 79, 89, 0.05);
+}
+
+.stat-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #a39395;
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.stat-value {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #8a4f59;
+}
+
+/* --- TABLE --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    text-align: left;
+    padding: 18px;
+    background-color: #fff5f6;
+    color: #8a4f59;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 10px 10px 0 0;
+}
+
+td {
+    padding: 18px;
+    border-bottom: 1px solid #f0eae4;
+    font-size: 14px;
+    color: #555;
+}
+
+tr:last-child td { border-bottom: none; }
+
+.badge {
+    padding: 6px 14px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+}
